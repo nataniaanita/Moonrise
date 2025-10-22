@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b27c8f466f524448b93b4b92739345bc, type: 3}
+  m_Name: FarmData
+  m_EditorClassIdentifier: 
+  fenceData:
+  - _name: SmallFarm
+    _id: 1
+    _size: {x: 5, y: 5}
+    _prefab: {fileID: 7731782241307147059, guid: f219958b9a7064a8caf46b1bdab22313, type: 3}
+    _price: 50
+    _icon: {fileID: 21300000, guid: eb7144d28b3e24661bc817e60438c7c5, type: 3}
+    _type: Farm
+  - _name: MediumFarm
+    _id: 2
+    _size: {x: 10, y: 10}
+    _prefab: {fileID: 4474465537824429792, guid: a15e4cbee5aca42338f7347d7f507c83, type: 3}
+    _price: 100
+    _icon: {fileID: 21300000, guid: 0b076823f086f4cc6a8f74c5454a7e1e, type: 3}
+    _type: Farm
+  - _name: LargeFarm
+    _id: 3
+    _size: {x: 15, y: 15}
+    _prefab: {fileID: 4708321417307548619, guid: baf42c1b3e74945b4bfab6e5ba439315, type: 3}
+    _price: 200
+    _icon: {fileID: 21300000, guid: 36a73b71c285c4abea6d57d60e3957f6, type: 3}
+    _type: Farm
+  - _name: Dirt
+    _id: 4
+    _size: {x: 1, y: 1}
+    _prefab: {fileID: 5675768703701677945, guid: ea95e0df3fe664dcaaaa0a6b25ed3e2b, type: 3}
+    _price: 0
+    _icon: {fileID: 21300000, guid: ff833546e2c534339b2aa3d51e62b74f, type: 3}
+    _type: Dirt

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8a8879235472874d88f06050dac43b3, type: 3}
+  m_Name: TomatoSapling
+  m_EditorClassIdentifier: 
+  name: TOMATO SAPLING
+  icon: {fileID: 21300000, guid: 7483e8649743c4604b5df1ceedaa1f1c, type: 3}
+  isDefaultItem: 0
+  itemType: 1
+  quantity: 0
+  prefab: {fileID: 6651310731303358679, guid: 1392dbd2be3bbd04d8e5c57b904b42ae, type: 3}

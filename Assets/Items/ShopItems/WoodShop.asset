@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c84fe17f355b844c3b24115277014a97, type: 3}
+  m_Name: WoodShop
+  m_EditorClassIdentifier: 
+  itemName: WOOD
+  icon: {fileID: 21300000, guid: b152966ddbe3b034fb287f2083ad6024, type: 3}
+  description: 
+  price: 100
+  itemType: 1
+  isOneTimePurchase: 0
+  quantity: 0
+  canBeSold: 1
